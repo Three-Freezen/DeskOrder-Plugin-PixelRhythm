@@ -130,7 +130,6 @@ appearance-pixelbars-1.0.0.dopkg
 
 ## 开发
 
-- 设计稿 / 生成器 / 实机验收图在宿主仓库 [`UI重构/像素律动/`](https://github.com/Three-Freezen/DeskOrder)；
 - 作者向规范见插件社区仓 [`PLUGIN-SPEC.md` §4.2](https://github.com/Three-Freezen/DeskOrder-Plugins/blob/main/PLUGIN-SPEC.md)；
 - 重新打包：`plugin-community/tools/build-pixelbars.ps1`（`.dopkg` 就是 `plugin.json` 在根目录的 zip）。
 

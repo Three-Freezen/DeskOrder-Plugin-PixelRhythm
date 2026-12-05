@@ -137,7 +137,6 @@ Installed keys look like `pack:three-freezen.pixel-rhythm:<id>`.
 
 ## Development
 
-- Design boards, generators and device screenshots live in the host repo under `UI重构/像素律动/`;
 - Author-facing spec: [`PLUGIN-SPEC.md` §4.2](https://github.com/Three-Freezen/DeskOrder-Plugins/blob/main/PLUGIN-SPEC.md);
 - Repack with `plugin-community/tools/build-pixelbars.ps1` (a `.dopkg` is a zip with `plugin.json` at the root).
 
