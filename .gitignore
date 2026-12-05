@@ -1,0 +1,9 @@
+# build products
+*.dopkg
+*.minisig
+dist/
+
+# signing keys
+*.key.json
+keys/
+!tools/lab-key/
